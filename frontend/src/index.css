@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Kuch customized custom resets agar aapko chahiye hon */
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, sans-serif;
+}
